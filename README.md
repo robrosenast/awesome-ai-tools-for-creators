@@ -42,7 +42,8 @@ New reviews go up on the [A1 Republic YouTube channel](https://www.youtube.com/@
 
 ## AI Music and Voice
 
-- [Suno](https://suno.com) - Full songs with vocals. Free plan (no commercial use), Pro $10/mo. [Video review](https://www.youtube.com/watch?v=mgAe2KyiNAU)
+- [DistroKid](https://distrokid.com/vip/seven/11482874) - Puts your songs (including Suno AI songs made on a paid plan) on Spotify, Apple Music and YouTube Music. No free plan, paid from $24.99/yr. [Video review](https://www.youtube.com/watch?v=3Nh1DmsyMJA)
+- [Suno](https://suno.com) - Full songs with vocals. Free plan (no commercial use), Pro $10/mo. [Video review](https://www.youtube.com/watch?v=3Nh1DmsyMJA)
 - [Udio](https://www.udio.com) - High-quality songs. Free plan, commercial use on Pro $30/mo. [Video review](https://www.youtube.com/watch?v=XIHpy7pgy_U)
 - [ElevenLabs](https://try.elevenlabs.io/37v43h70lh4r) - Voiceovers, voice cloning and AI songs. Free plan (no commercial use), Starter $6/mo. [Video review](https://www.youtube.com/watch?v=UVA8pfvOJ2E)
 
