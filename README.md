@@ -27,6 +27,8 @@ New reviews go up on the [A1 Republic YouTube channel](https://www.youtube.com/@
 - [Grok](https://grok.com) - Real-time news and posts from X. Free plan, paid from $10/mo. [Video review](https://www.youtube.com/watch?v=ASb16MAls4Q)
 - [DeepSeek](https://chat.deepseek.com) - Free AI chat for everyday questions, coding help and studying. Free web and app, no subscription (API is pay-as-you-go). [Video review](https://www.youtube.com/watch?v=6yZNUnrpnO0)
 
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat with no sign-up; free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4/S4.1, and an API with tools and reasoning.
+
 ## AI Avatar Video
 
 - [HeyGen](https://www.heygen.com) - Talking-avatar videos and video translation. Free plan (3 videos/mo), Creator $29/mo. [Video review](https://www.youtube.com/watch?v=vJKcw4e7uEI)
